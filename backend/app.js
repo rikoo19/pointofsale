@@ -34,6 +34,7 @@ function authMiddleware(req, res, next) {
   }
 }
 
+app.get('/', (req, res) => res.json({ ok: true, service: 'POS Neon API', hint: '/health' }));
 app.get('/health', (req, res) => res.json({ ok: true }));
 
 app.post('/auth/register', async (req, res) => {
