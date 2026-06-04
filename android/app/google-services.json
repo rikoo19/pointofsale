@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267105443497",
+    "project_id": "pos-mobile-app-db170",
+    "storage_bucket": "pos-mobile-app-db170.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267105443497:android:f88b378990eeeb2af353b8",
+        "android_client_info": {
+          "package_name": "com.example.pos_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAffZiZgYeVqrmSr6_w_J0E31c9Z41nxM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
